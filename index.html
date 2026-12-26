@@ -4,199 +4,260 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VELORA | Luxury Watches & Handbags</title>
+<title>VELORA | The Luxury Collection</title>
+<meta name="description" content="VELORA — timeless luxury watches and elegant handbags. Discover the art of refined style.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
+:root{
+--black:#111111;
+--dark:#191919;
+--gold:#C6A66B;
+--lightgold:#E3CB9D;
+--white:#FFFFFF;
+--cream:#F7F5F0;
+--gray:#999999;
+}
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#fffaf6;color:#211c24}
-header{background:#17131e;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
-.logo{font-family:Georgia,serif;font-size:30px;letter-spacing:5px;color:#e6c58b}
-nav a{color:white;text-decoration:none;margin:0 12px;font-size:14px}
-nav a:hover{color:#e6c58b}
-.hero{min-height:570px;background:linear-gradient(90deg,rgba(20,15,25,.9),rgba(20,15,25,.2)),url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1600') center/cover;display:flex;align-items:center;padding:8%;color:white}
-.hero-content{max-width:550px}
-.hero h1{font-family:Georgia,serif;font-size:58px;line-height:1.1;margin:20px 0;color:#f4dfbd}
-.hero p{line-height:1.8;margin-bottom:25px}
-.tag{letter-spacing:4px;color:#e6c58b;font-size:13px}
-.btn{display:inline-block;background:#d8b477;color:#201927;padding:14px 27px;text-decoration:none;border-radius:3px;font-weight:bold;border:0;cursor:pointer}
-.btn:hover{background:#f0d5a6}
-section{padding:75px 7%}
-.section-title{text-align:center;font-family:Georgia,serif;font-size:38px;margin-bottom:12px;color:#322438}
-.subtitle{text-align:center;color:#82747d;margin-bottom:40px}
-.categories{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.category{height:350px;position:relative;overflow:hidden;border-radius:8px}
-.category img{width:100%;height:100%;object-fit:cover;transition:.5s}
-.category:hover img{transform:scale(1.06)}
-.category-text{position:absolute;bottom:25px;left:25px;color:white;text-shadow:0 2px 8px #000}
-.category-text h3{font-family:Georgia,serif;font-size:30px;margin-bottom:12px}
-.products{background:#f5e9e8}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--black)}
+a{text-decoration:none;color:inherit}
+img{width:100%;display:block}
+.topbar{background:#000;color:var(--gold);text-align:center;padding:11px;font-size:10px;letter-spacing:3px}
+header{height:85px;background:#111;display:flex;align-items:center;justify-content:space-between;padding:0 7%;position:sticky;top:0;z-index:100;border-bottom:1px solid #ffffff20}
+.logo{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:39px;letter-spacing:8px;font-weight:600}
+nav{display:flex;gap:27px;align-items:center}
+nav a{color:white;font-size:10px;letter-spacing:1.5px;transition:.3s}
+nav a:hover{color:var(--gold)}
+nav .contact-link{border:1px solid var(--gold);padding:12px 17px;color:var(--gold)}
+.hero{height:690px;background:linear-gradient(90deg,#000000df,#00000035),url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1800') center/cover;display:flex;align-items:center;padding:8%}
+.hero-content{max-width:620px;color:white}
+.eyebrow{font-size:10px;letter-spacing:5px;color:var(--gold)}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(65px,9vw,112px);font-weight:400;line-height:.92;margin:25px 0}
+.hero h1 span{color:var(--gold);font-style:italic}
+.hero p{font-size:13px;line-height:2;color:#ddd;max-width:430px;margin-bottom:32px}
+.btn{display:inline-block;background:var(--gold);color:#111;padding:16px 29px;font-size:10px;letter-spacing:2px;font-weight:700;transition:.3s}
+.btn:hover{background:var(--lightgold);transform:translateY(-3px)}
+.btn-outline{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:15px 27px;font-size:10px;letter-spacing:2px}
+.intro{text-align:center;padding:100px 7% 55px}
+.intro h2,.heading h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:57px}
+.intro p,.heading p{color:#777;font-size:12px;letter-spacing:1.5px;margin-top:12px}
+.line{width:50px;height:1px;background:var(--gold);margin:24px auto}
+.collections{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:15px 7% 95px}
+.collection-card{height:500px;position:relative;overflow:hidden;background:#222}
+.collection-card img{height:100%;object-fit:cover;transition:.7s}
+.collection-card:hover img{transform:scale(1.06)}
+.collection-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000b,transparent 70%)}
+.collection-info{position:absolute;bottom:38px;left:35px;color:white;z-index:2}
+.collection-info h3{font-family:'Cormorant Garamond',serif;font-size:43px;font-weight:400;margin-bottom:8px}
+.collection-info p{font-size:10px;letter-spacing:2px;color:var(--lightgold);margin-bottom:22px}
+.products{background:#111;color:white;padding:90px 7%}
+.products.white{background:#f7f5f0;color:#111}
+.heading{text-align:center;margin-bottom:48px}
+.heading h2{font-size:53px}
+.heading p{color:#aaa}
+.white .heading p{color:#777}
 .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
-.product{background:white;border-radius:8px;overflow:hidden;box-shadow:0 5px 22px #35243b12}
-.product img{width:100%;height:260px;object-fit:cover}
-.product-info{padding:20px}
-.product-info h3{font-family:Georgia,serif;font-size:21px;margin-bottom:8px}
-.price{color:#9b6c42;font-weight:bold;margin:12px 0}
-.product button{width:100%;padding:12px;background:#29202f;color:white;border:0;cursor:pointer;border-radius:3px}
-.product button:hover{background:#a77c9b}
-.about{background:#211b29;color:white;text-align:center}
-.about .section-title{color:#f0d8ad}
-.about p{max-width:700px;margin:20px auto;line-height:1.9;color:#e5dce6}
-.contact{text-align:center}
-footer{background:#17131e;color:#ddd;text-align:center;padding:30px 15px;line-height:2}
-footer span{color:#e6c58b}
-.cart{position:fixed;right:20px;bottom:20px;background:#d8b477;color:#211c24;padding:15px 20px;border-radius:30px;font-weight:bold;box-shadow:0 4px 15px #0003;z-index:5}
-@media(max-width:750px){
-.hero h1{font-size:40px}
-.categories,.product-grid{grid-template-columns:1fr}
-.category{height:280px}
-header{justify-content:center}
-nav{text-align:center;line-height:2}
-section{padding:55px 6%}
+.product{background:#202020;transition:.3s}
+.white .product{background:white}
+.product:hover{transform:translateY(-6px)}
+.product-image{height:340px;overflow:hidden;background:#ddd}
+.product-image img{height:100%;object-fit:cover;transition:.6s}
+.product:hover img{transform:scale(1.05)}
+.product-info{text-align:center;padding:25px 15px}
+.product-info small{color:var(--gold);font-size:9px;letter-spacing:2px}
+.product-info h3{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:500;margin:10px 0}
+.product-info p{font-size:11px;color:#aaa}
+.white .product-info p{color:#777}
+.product-info button{background:transparent;border:1px solid var(--gold);color:var(--gold);padding:13px 25px;margin-top:18px;cursor:pointer;font-size:10px;letter-spacing:1.5px}
+.white .product-info button{color:#111}
+.product-info button:hover{background:var(--gold);color:#111}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center;background:#eae7e0;padding:90px 9%}
+.story img{height:480px;object-fit:cover}
+.story h2{font-family:'Cormorant Garamond',serif;font-size:65px;font-weight:400;line-height:1;margin:23px 0}
+.story p{font-size:13px;line-height:2;color:#666;margin-bottom:20px}
+.story .eyebrow{color:#927340}
+.contact{text-align:center;background:#111;color:white;padding:95px 7%}
+.contact h2{font-family:'Cormorant Garamond',serif;font-size:58px;font-weight:400;margin:20px 0}
+.contact p{font-size:12px;color:#aaa;margin-bottom:28px}
+footer{background:#050505;color:#aaa;padding:60px 7% 25px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+footer h4{color:var(--gold);font-size:11px;letter-spacing:2px;margin-bottom:20px}
+footer a{display:block;font-size:12px;margin:13px 0}
+footer p{font-size:12px;line-height:2;margin-top:17px;max-width:370px}
+.copyright{border-top:1px solid #333;text-align:center;padding-top:25px;margin-top:40px;font-size:10px;letter-spacing:2px}
+.cart{position:fixed;bottom:23px;right:23px;background:var(--gold);color:#111;padding:16px 22px;border-radius:30px;z-index:99;font-size:12px;font-weight:bold;box-shadow:0 5px 20px #0004}
+@media(max-width:850px){
+header{height:auto;min-height:85px;flex-direction:column;padding:15px;gap:12px}
+nav{flex-wrap:wrap;justify-content:center;gap:14px}
+.hero{height:580px}
+.collections{grid-template-columns:1fr}
+.collection-card{height:400px}
+.product-grid{grid-template-columns:repeat(2,1fr)}
+.story{grid-template-columns:1fr;gap:30px}
+}
+@media(max-width:550px){
+.hero{height:560px;padding:7%}
+.hero h1{font-size:68px}
+.intro h2,.heading h2{font-size:43px}
+.product-grid{grid-template-columns:1fr}
+.product-image{height:350px}
+.footer-grid{grid-template-columns:1fr}
+.logo{font-size:32px}
+nav a{font-size:9px}
 }
 </style>
 </head>
 
 <body>
 
+<div class="topbar">✦ TIMELESS STYLE · EFFORTLESS ELEGANCE ✦</div>
+
 <header>
-<div class="logo">VELORA</div>
+<a href="#home" class="logo">VELORA</a>
 <nav>
-<a href="#home">Home</a>
-<a href="#collections">Collections</a>
-<a href="#watches">Watches</a>
-<a href="#bags">Handbags</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
+<a href="#home">HOME</a>
+<a href="#collections">COLLECTIONS</a>
+<a href="#watches">WATCHES</a>
+<a href="#bags">HANDBAGS</a>
+<a href="#story">OUR STORY</a>
+<a href="#contact" class="contact-link">CONTACT</a>
 </nav>
 </header>
 
-<div class="hero" id="home">
+<main>
+<section class="hero" id="home">
 <div class="hero-content">
-<div class="tag">TIMELESS STYLE. EFFORTLESS ELEGANCE.</div>
-<h1>Discover Your Signature Style</h1>
-<p>Explore a world of elegant watches and beautiful handbags. Make every moment and every look unforgettable with VELORA.</p>
-<a href="#collections" class="btn">EXPLORE COLLECTION</a>
+<div class="eyebrow">THE ART OF LUXURY</div>
+<h1>Beyond<br>the <span>Ordinary.</span></h1>
+<p>Discover timeless watches and elegant handbags, carefully presented for those who appreciate refined design and effortless sophistication.</p>
+<a href="#collections" class="btn">EXPLORE COLLECTIONS →</a>
 </div>
-</div>
+</section>
 
-<section id="collections">
-<h2 class="section-title">Our Collections</h2>
-<p class="subtitle">Elegance made for every occasion.</p>
-<div class="categories">
-<div class="category">
-<img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=900" alt="Luxury men's watch">
-<div class="category-text">
+<section class="intro" id="collections">
+<div class="eyebrow" style="color:#9d7d48">THE VELORA COLLECTION</div>
+<h2>Elegance in Every Detail</h2>
+<div class="line"></div>
+<p>DISCOVER YOUR SIGNATURE STYLE</p>
+</section>
+
+<section class="collections">
+<a class="collection-card" href="#watches">
+<img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=1000" alt="Luxury men's watch">
+<div class="collection-info">
 <h3>Men's Watches</h3>
-<a href="#watches" class="btn">Explore Watches</a>
+<p>PRECISION · CHARACTER · TIMELESS DESIGN</p>
+<span class="btn">DISCOVER WATCHES →</span>
 </div>
-</div>
-<div class="category">
-<img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=900" alt="Elegant women's handbag">
-<div class="category-text">
+</a>
+<a class="collection-card" href="#bags">
+<img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=1000" alt="Luxury handbag">
+<div class="collection-info">
 <h3>Women's Handbags</h3>
-<a href="#bags" class="btn">Explore Handbags</a>
+<p>FORM · BEAUTY · EFFORTLESS STYLE</p>
+<span class="btn">DISCOVER HANDBAGS →</span>
 </div>
-</div>
-</div>
+</a>
 </section>
 
 <section class="products" id="watches">
-<h2 class="section-title">Men's Watches</h2>
-<p class="subtitle">A timeless touch of sophistication.</p>
+<div class="heading">
+<div class="eyebrow">THE TIMEPIECE EDIT</div>
+<h2>Master the Moment</h2>
+<div class="line"></div>
+<p>TIMELESS WATCHES FOR EVERY OCCASION</p>
+</div>
 <div class="product-grid">
 <div class="product">
-<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Classic watch">
-<div class="product-info">
-<h3>Classic Gold Watch</h3>
-<p>Elegant everyday style.</p>
-<div class="price">Price: Contact us</div>
-<button onclick="addCart('Classic Gold Watch')">Add to Cart</button>
-</div>
+<div class="product-image"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800" alt="Classic gold watch"></div>
+<div class="product-info"><small>VELORA CLASSICS</small><h3>Classic Gold</h3><p>Refined elegance for every day.</p><button onclick="addCart('Classic Gold Watch')">ADD TO BAG</button></div>
 </div>
 <div class="product">
-<img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=700" alt="Luxury watch">
-<div class="product-info">
-<h3>Royal Timepiece</h3>
-<p>Designed for special moments.</p>
-<div class="price">Price: Contact us</div>
-<button onclick="addCart('Royal Timepiece')">Add to Cart</button>
-</div>
+<div class="product-image"><img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=800" alt="Royal timepiece"></div>
+<div class="product-info"><small>THE SIGNATURE</small><h3>Royal Timepiece</h3><p>Designed to make a statement.</p><button onclick="addCart('Royal Timepiece')">ADD TO BAG</button></div>
 </div>
 <div class="product">
-<img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=700" alt="Modern watch">
-<div class="product-info">
-<h3>Modern Edition</h3>
-<p>Minimal look, timeless appeal.</p>
-<div class="price">Price: Contact us</div>
-<button onclick="addCart('Modern Edition')">Add to Cart</button>
-</div>
+<div class="product-image"><img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800" alt="Modern watch"></div>
+<div class="product-info"><small>MODERN COLLECTION</small><h3>Modern Edition</h3><p>Minimal style, lasting impression.</p><button onclick="addCart('Modern Edition')">ADD TO BAG</button></div>
 </div>
 </div>
 </section>
 
-<section id="bags">
-<h2 class="section-title">Women's Handbags</h2>
-<p class="subtitle">Beautiful details. Effortless elegance.</p>
+<section class="products white" id="bags">
+<div class="heading">
+<div class="eyebrow" style="color:#9d7d48">THE HANDBAG EDIT</div>
+<h2>Carry Your Signature</h2>
+<div class="line"></div>
+<p>BEAUTY IN EVERY DETAIL</p>
+</div>
 <div class="product-grid">
 <div class="product">
-<img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700" alt="Elegant handbag">
-<div class="product-info">
-<h3>Elegant Classic Bag</h3>
-<p>Perfect for everyday elegance.</p>
-<div class="price">Price: Contact us</div>
-<button onclick="addCart('Elegant Classic Bag')">Add to Cart</button>
-</div>
+<div class="product-image"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800" alt="Classic handbag"></div>
+<div class="product-info"><small>THE CLASSICS</small><h3>Elegant Classic</h3><p>Everyday style, beautifully refined.</p><button onclick="addCart('Elegant Classic Bag')">ADD TO BAG</button></div>
 </div>
 <div class="product">
-<img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=700" alt="Fashion handbag">
-<div class="product-info">
-<h3>Rose Collection Bag</h3>
-<p>A beautiful statement piece.</p>
-<div class="price">Price: Contact us</div>
-<button onclick="addCart('Rose Collection Bag')">Add to Cart</button>
-</div>
+<div class="product-image"><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800" alt="Rose collection handbag"></div>
+<div class="product-info"><small>THE ROSE EDIT</small><h3>Rose Collection</h3><p>A graceful statement piece.</p><button onclick="addCart('Rose Collection Bag')">ADD TO BAG</button></div>
 </div>
 <div class="product">
-<img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700" alt="Designer style handbag">
-<div class="product-info">
-<h3>Signature Handbag</h3>
-<p>Style that speaks for itself.</p>
-<div class="price">Price: Contact us</div>
-<button onclick="addCart('Signature Handbag')">Add to Cart</button>
-</div>
+<div class="product-image"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800" alt="Signature handbag"></div>
+<div class="product-info"><small>VELORA SIGNATURE</small><h3>Signature Handbag</h3><p>Elegance that speaks for itself.</p><button onclick="addCart('Signature Handbag')">ADD TO BAG</button></div>
 </div>
 </div>
 </section>
 
-<section class="about" id="about">
-<h2 class="section-title">The World of VELORA</h2>
-<p>VELORA celebrates timeless style, confidence and elegance. Our collections bring together stylish watches and beautiful handbags for people who love expressing themselves through fashion.</p>
-<p>TIMELESS STYLE. EFFORTLESS ELEGANCE.</p>
+<section class="story" id="story">
+<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1000" alt="Luxury fashion editorial">
+<div>
+<div class="eyebrow">THE VELORA PHILOSOPHY</div>
+<h2>Luxury is<br>in the Details.</h2>
+<p>At VELORA, we celebrate individuality, confidence and timeless style. Our world brings together elegant watches and beautifully designed handbags.</p>
+<p>Every detail is an opportunity to express who you are. Discover a collection inspired by modern elegance.</p>
+<a href="#contact" class="btn">DISCOVER OUR STORY →</a>
+</div>
 </section>
 
 <section class="contact" id="contact">
-<h2 class="section-title">Get In Touch</h2>
-<p class="subtitle">Interested in our collection? We'd love to hear from you.</p>
-<a class="btn" href="mailto:your-email@example.com">CONTACT VELORA</a>
+<div class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</div>
+<h2>Connect with VELORA</h2>
+<p>For collection enquiries and product information, contact our team.</p>
+<a href="mailto:your-email@example.com" class="btn">CONTACT VELORA</a>
 </section>
+</main>
 
-<div class="cart">🛍️ Cart: <span id="cartCount">0</span></div>
+<div class="cart">✦ MY BAG: <span id="cartCount">0</span></div>
 
 <footer>
-<div class="logo">VELORA</div>
-<p>TIMELESS STYLE. EFFORTLESS ELEGANCE.</p>
-<p>Men's Watches | Women's Handbags</p>
-<p>© 2026 VELORA. All rights reserved.</p>
+<div class="footer-grid">
+<div>
+<a href="#home" class="logo">VELORA</a>
+<p>TIMELESS STYLE. EFFORTLESS ELEGANCE.<br>A world of refined watches and beautiful handbags.</p>
+</div>
+<div>
+<h4>COLLECTIONS</h4>
+<a href="#watches">Men's Watches</a>
+<a href="#bags">Women's Handbags</a>
+<a href="#collections">Explore All</a>
+</div>
+<div>
+<h4>VELORA</h4>
+<a href="#story">Our Story</a>
+<a href="#contact">Contact Us</a>
+<a href="#home">Back to Top ↑</a>
+</div>
+</div>
+<div class="copyright">© 2026 VELORA · ALL RIGHTS RESERVED</div>
 </footer>
 
 <script>
-let cartCount = 0;
-function addCart(productName) {
- cartCount++;
- document.getElementById("cartCount").textContent = cartCount;
- alert(productName + " added to your demo cart!");
+let cartCount=0;
+function addCart(name){
+cartCount++;
+document.getElementById('cartCount').textContent=cartCount;
+alert(name+' added to your demo bag!');
 }
 </script>
-
 </body>
 </html>
