@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELORA | Luxury Watches & Handbags</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#fffaf6;color:#211c24}
+header{background:#17131e;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-family:Georgia,serif;font-size:30px;letter-spacing:5px;color:#e6c58b}
+nav a{color:white;text-decoration:none;margin:0 12px;font-size:14px}
+nav a:hover{color:#e6c58b}
+.hero{min-height:570px;background:linear-gradient(90deg,rgba(20,15,25,.9),rgba(20,15,25,.2)),url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1600') center/cover;display:flex;align-items:center;padding:8%;color:white}
+.hero-content{max-width:550px}
+.hero h1{font-family:Georgia,serif;font-size:58px;line-height:1.1;margin:20px 0;color:#f4dfbd}
+.hero p{line-height:1.8;margin-bottom:25px}
+.tag{letter-spacing:4px;color:#e6c58b;font-size:13px}
+.btn{display:inline-block;background:#d8b477;color:#201927;padding:14px 27px;text-decoration:none;border-radius:3px;font-weight:bold;border:0;cursor:pointer}
+.btn:hover{background:#f0d5a6}
+section{padding:75px 7%}
+.section-title{text-align:center;font-family:Georgia,serif;font-size:38px;margin-bottom:12px;color:#322438}
+.subtitle{text-align:center;color:#82747d;margin-bottom:40px}
+.categories{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.category{height:350px;position:relative;overflow:hidden;border-radius:8px}
+.category img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.category:hover img{transform:scale(1.06)}
+.category-text{position:absolute;bottom:25px;left:25px;color:white;text-shadow:0 2px 8px #000}
+.category-text h3{font-family:Georgia,serif;font-size:30px;margin-bottom:12px}
+.products{background:#f5e9e8}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.product{background:white;border-radius:8px;overflow:hidden;box-shadow:0 5px 22px #35243b12}
+.product img{width:100%;height:260px;object-fit:cover}
+.product-info{padding:20px}
+.product-info h3{font-family:Georgia,serif;font-size:21px;margin-bottom:8px}
+.price{color:#9b6c42;font-weight:bold;margin:12px 0}
+.product button{width:100%;padding:12px;background:#29202f;color:white;border:0;cursor:pointer;border-radius:3px}
+.product button:hover{background:#a77c9b}
+.about{background:#211b29;color:white;text-align:center}
+.about .section-title{color:#f0d8ad}
+.about p{max-width:700px;margin:20px auto;line-height:1.9;color:#e5dce6}
+.contact{text-align:center}
+footer{background:#17131e;color:#ddd;text-align:center;padding:30px 15px;line-height:2}
+footer span{color:#e6c58b}
+.cart{position:fixed;right:20px;bottom:20px;background:#d8b477;color:#211c24;padding:15px 20px;border-radius:30px;font-weight:bold;box-shadow:0 4px 15px #0003;z-index:5}
+@media(max-width:750px){
+.hero h1{font-size:40px}
+.categories,.product-grid{grid-template-columns:1fr}
+.category{height:280px}
+header{justify-content:center}
+nav{text-align:center;line-height:2}
+section{padding:55px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">VELORA</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#collections">Collections</a>
+<a href="#watches">Watches</a>
+<a href="#bags">Handbags</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="tag">TIMELESS STYLE. EFFORTLESS ELEGANCE.</div>
+<h1>Discover Your Signature Style</h1>
+<p>Explore a world of elegant watches and beautiful handbags. Make every moment and every look unforgettable with VELORA.</p>
+<a href="#collections" class="btn">EXPLORE COLLECTION</a>
+</div>
+</div>
+
+<section id="collections">
+<h2 class="section-title">Our Collections</h2>
+<p class="subtitle">Elegance made for every occasion.</p>
+<div class="categories">
+<div class="category">
+<img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=900" alt="Luxury men's watch">
+<div class="category-text">
+<h3>Men's Watches</h3>
+<a href="#watches" class="btn">Explore Watches</a>
+</div>
+</div>
+<div class="category">
+<img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=900" alt="Elegant women's handbag">
+<div class="category-text">
+<h3>Women's Handbags</h3>
+<a href="#bags" class="btn">Explore Handbags</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="products" id="watches">
+<h2 class="section-title">Men's Watches</h2>
+<p class="subtitle">A timeless touch of sophistication.</p>
+<div class="product-grid">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Classic watch">
+<div class="product-info">
+<h3>Classic Gold Watch</h3>
+<p>Elegant everyday style.</p>
+<div class="price">Price: Contact us</div>
+<button onclick="addCart('Classic Gold Watch')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=700" alt="Luxury watch">
+<div class="product-info">
+<h3>Royal Timepiece</h3>
+<p>Designed for special moments.</p>
+<div class="price">Price: Contact us</div>
+<button onclick="addCart('Royal Timepiece')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=700" alt="Modern watch">
+<div class="product-info">
+<h3>Modern Edition</h3>
+<p>Minimal look, timeless appeal.</p>
+<div class="price">Price: Contact us</div>
+<button onclick="addCart('Modern Edition')">Add to Cart</button>
+</div>
+</div>
+</div>
+</section>
+
+<section id="bags">
+<h2 class="section-title">Women's Handbags</h2>
+<p class="subtitle">Beautiful details. Effortless elegance.</p>
+<div class="product-grid">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700" alt="Elegant handbag">
+<div class="product-info">
+<h3>Elegant Classic Bag</h3>
+<p>Perfect for everyday elegance.</p>
+<div class="price">Price: Contact us</div>
+<button onclick="addCart('Elegant Classic Bag')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=700" alt="Fashion handbag">
+<div class="product-info">
+<h3>Rose Collection Bag</h3>
+<p>A beautiful statement piece.</p>
+<div class="price">Price: Contact us</div>
+<button onclick="addCart('Rose Collection Bag')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700" alt="Designer style handbag">
+<div class="product-info">
+<h3>Signature Handbag</h3>
+<p>Style that speaks for itself.</p>
+<div class="price">Price: Contact us</div>
+<button onclick="addCart('Signature Handbag')">Add to Cart</button>
+</div>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<h2 class="section-title">The World of VELORA</h2>
+<p>VELORA celebrates timeless style, confidence and elegance. Our collections bring together stylish watches and beautiful handbags for people who love expressing themselves through fashion.</p>
+<p>TIMELESS STYLE. EFFORTLESS ELEGANCE.</p>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="section-title">Get In Touch</h2>
+<p class="subtitle">Interested in our collection? We'd love to hear from you.</p>
+<a class="btn" href="mailto:your-email@example.com">CONTACT VELORA</a>
+</section>
+
+<div class="cart">🛍️ Cart: <span id="cartCount">0</span></div>
+
+<footer>
+<div class="logo">VELORA</div>
+<p>TIMELESS STYLE. EFFORTLESS ELEGANCE.</p>
+<p>Men's Watches | Women's Handbags</p>
+<p>© 2026 VELORA. All rights reserved.</p>
+</footer>
+
+<script>
+let cartCount = 0;
+function addCart(productName) {
+ cartCount++;
+ document.getElementById("cartCount").textContent = cartCount;
+ alert(productName + " added to your demo cart!");
+}
+</script>
+
+</body>
+</html>
